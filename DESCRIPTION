@@ -1,0 +1,10 @@
+Package: StudyPlanning
+Title: Advanced Data Science I Homework 4
+Version: 0.0.0.9000
+Authors@R: 
+    person("Zixu", "Luo", , "zluo33@jh.edu", role = "aut")
+Description: Zixu wrote this R package that implements his study planning analysis from the prior project where subjects can vary study parameters, such as inputs to the power calculator, cost per subject and so on.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
